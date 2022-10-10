@@ -15,7 +15,7 @@
 
 ## Basic-Layout-4
 
-<img src="https://user-images.githubusercontent.com/112861614/194775852-5e599eda-448f-4321-84a1-9d1254ca9fa5.jpg width="500px">
+<img src="https://user-images.githubusercontent.com/112861614/194775852-5e599eda-448f-4321-84a1-9d1254ca9fa5.jpg" width="500px">
 
 
 ## Basic-Layout-5
