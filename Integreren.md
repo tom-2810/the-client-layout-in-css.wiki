@@ -72,7 +72,7 @@ Voor deze layout heb ik de grid-area overschreven. Ik geef namelijk per element 
 
 ## Basic-Layout-8
 
-Voor deze layout had ik exact drie columns nodig van dezelfde breedte. Hiervoor heb ik `repeat(3, 1fr)` voor gebruikt.
+Voor deze layout had ik exact drie columns nodig van dezelfde breedte. Hiervoor heb ik `repeat(3, 1fr)` gebruikt.
 De bovenste row (dus drie columns) worden gebruikt door de header.
 
 [basic-layout-8 ontwerp](https://github.com/tom-2810/the-client-layout-in-css/wiki/Ontwerpen#basic-layout-8)
