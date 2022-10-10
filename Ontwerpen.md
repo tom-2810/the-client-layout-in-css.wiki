@@ -1,4 +1,4 @@
-## Basis-Layout-1
+## Basic-Layout-1
 
 ![20221009_204741](https://user-images.githubusercontent.com/112861614/194775815-6eeae8ad-602d-4928-9795-0048636bf9ab.jpg)
 
