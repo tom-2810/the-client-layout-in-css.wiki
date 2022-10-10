@@ -45,6 +45,8 @@ Zelfde aanpak, maar dan een `repeat()` voor de rows.
 
 ## Basic-Layout-5
 
+
+
 [basic-layout-5 ontwerp](https://github.com/tom-2810/the-client-layout-in-css/wiki/Ontwerpen#basic-layout-5)
 
 ![Schermopname (5)](https://user-images.githubusercontent.com/112861614/194834414-38f1345a-3b31-4499-bb33-d09af7882a5b.png)
