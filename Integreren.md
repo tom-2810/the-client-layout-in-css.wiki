@@ -45,7 +45,7 @@ Zelfde aanpak, maar dan een `repeat()` voor de rows.
 
 ## Basic-Layout-5
 
-
+De eerste en derde row heb ik handmatig aangegeven. Daartussen zit een fr-unit waarmee de tussenruimte word opgevuld.
 
 [basic-layout-5 ontwerp](https://github.com/tom-2810/the-client-layout-in-css/wiki/Ontwerpen#basic-layout-5)
 
@@ -72,12 +72,17 @@ Voor deze layout heb ik de grid-area overschreven. Ik geef namelijk per element 
 
 ## Basic-Layout-8
 
+Voor deze layout had ik exact drie columns nodig van dezelfde breedte. Hiervoor heb ik `repeat(3, 1fr)` voor gebruikt.
+De bovenste row (dus drie columns) worden gebruikt door de header.
+
 [basic-layout-8 ontwerp](https://github.com/tom-2810/the-client-layout-in-css/wiki/Ontwerpen#basic-layout-8)
 
 ![Schermopname (8)](https://user-images.githubusercontent.com/112861614/194835436-b04cd042-b5db-4348-8a63-1d8fb839c46b.png)
 
 
 ## Basic-Layout-9
+
+Om het vierkant linksboven te maken met een 1:1 ratio, heb ik twee dezelfde waardes gebruikt. Door `rem-unit` te gebruiken i.p.v. een percentage blijft de verhouding gelijk, ongeacht de grootte van de `body`.
 
 [basic-layout-9 ontwerp](https://github.com/tom-2810/the-client-layout-in-css/wiki/Ontwerpen#basic-layout-9)
 
