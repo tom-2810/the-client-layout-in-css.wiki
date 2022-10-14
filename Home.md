@@ -3,5 +3,5 @@ In Integreren staan ook linkjes naar de bijbehorende schetsen.
 
 ## Inhoudsopgave
 
-- [Integreren](https://github.com/tom-2810/the-client-layout-in-css/wiki/Integreren)
+- [Bouwen](https://github.com/tom-2810/the-client-layout-in-css/wiki/Bouwen)
 - [Ontwerpen](https://github.com/tom-2810/the-client-layout-in-css/wiki/Ontwerpen)
